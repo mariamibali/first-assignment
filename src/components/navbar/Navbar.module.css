@@ -1,0 +1,22 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f58d04;
+  color: black;
+  font-size: 20px;
+  padding: 15px;
+}
+.navcomponents {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.navbtns {
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 12px;
+  padding: 5px 10px;
+}
